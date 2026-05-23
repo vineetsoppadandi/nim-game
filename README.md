@@ -2,6 +2,12 @@
 
 Java implementation of the NIM game built across three project phases as part of a Masters-level subject at the University of Melbourne. **Grade: 88%**
 
+## About
+
+- Developed a medium complexity user interactive NIM game using the core Java concepts of encapsulation, OOP (Object Oriented Programming), inheritance and polymorphism. Delivered the project on time and achieved an **88% grade**.
+- Designed the program based on the project specification; to accept up to 100 unique players, save an offline record of results for a reload and display the top 5 players' scores from all the matches.
+- Created UML (Unified Modelling Language) for the program to design the code.
+
 ## Project Phases
 
 | Folder | Description |
